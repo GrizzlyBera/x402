@@ -52,6 +52,10 @@ export const config: Record<string, ChainConfig> = {
     usdcAddress: "0xbbA60da06c2c5424f03f7434542280FCAd453d10",
     usdcName: "USDC",
   },
+  "80094": {
+    usdcAddress: "0x549943e04f40284185054145c6E4e9568C1D3241",
+    usdcName: "Bridged USDC (Stargate)",
+  },
 };
 
 export type ChainConfig = {

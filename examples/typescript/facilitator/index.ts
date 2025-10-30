@@ -105,7 +105,8 @@ app.get("/supported", async (req: Request, res: Response) => {
     kinds.push({
       x402Version: 1,
       scheme: "exact",
-      network: "base-sepolia",
+      // network: "base-sepolia",
+      network: "berachain",
     });
   }
 
@@ -138,6 +139,7 @@ app.post("/settle", async (req: Request, res: Response) => {
     let signer: Signer;
     if (SupportedEVMNetworks.includes(paymentRequirements.network)) {
       signer = await createSigner(paymentRequirements.network, EVM_PRIVATE_KEY);
+      console.log("got network", paymentRequirements.network);
     } else if (SupportedSVMNetworks.includes(paymentRequirements.network)) {
       signer = await createSigner(paymentRequirements.network, SVM_PRIVATE_KEY);
     } else {
