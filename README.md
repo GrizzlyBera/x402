@@ -1,3 +1,19 @@
+# Grizzly Notes
+
+From `x402/typescript`: `pnpm build`
+
+From `x402/examples/typescript/facilitator`
+* Config `.env`
+* `pnpm dev`
+
+From `x402/examples/typescript/servers/express`: `pnpm dev`
+* Config `.env`
+* `pnpm dev`
+
+From `x402/examples/typescript/clients/axios`: `pnpm dev`
+* Config `.env`
+* `pnpm dev`
+
 # x402 payments protocol
 
 > "1 line of code to accept digital dollars. No fee, 2 second settlement, $0.001 minimum payment."
